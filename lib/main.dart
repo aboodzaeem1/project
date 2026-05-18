@@ -148,9 +148,11 @@ class ProfilePage extends StatelessWidget {
                       10,
                     ),
                     child: Image.asset(
-                      'images/images1.jpeg',
+                          'images/images1.jpeg'
+                      ,
                       fit: BoxFit.cover,
                     ),
+
                   );
                 },
               ),
